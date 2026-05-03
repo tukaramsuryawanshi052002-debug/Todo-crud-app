@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Todos</title>
+        <link 
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+          integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" 
+          crossorigin="anonymous">
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer">
+        <link rel="stylesheet" href="./style.css">
+    </head>	
+    <body>
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <form id="todoForm">
+                                <div class="form-group">
+                                    <label for="todoItem">Todo Item</label>
+                                    <input type="text" class="form-control" id="todoItem" placeholder="Enter todo..." />
+                                </div>
+                                <!-- Hidden input to track edit ID -->
+                                <input type="hidden" id="editId" value="" />
+                                <button type="submit" class="btn btn-primary btn-block btn-sm" id="submitBtn">
+                                    Add Todo
+                                </button>
+                                <button type="button" class="btn btn-secondary btn-block btn-sm d-none" id="cancelBtn" onclick="onCancelEdit()">
+                                    Cancel
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <ul class="list-group" id="todoList">
+                        <!-- Todo items rendered here -->
+                    </ul>
+                </div>
+            </div>       
+        </div>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>       
+      <script src="./app.js"></script>
+    </body>
+</html>
