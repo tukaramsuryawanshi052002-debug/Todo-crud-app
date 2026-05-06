@@ -12,14 +12,12 @@ body {
     font-size: 24px;
 }
 
-/* Edit mode highlight on form card */
 .card.edit-mode {
     border: 2px solid #007bff;
     box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
     transition: border 0.3s, box-shadow 0.3s;
 }
 
-/* Highlight the li being edited */
 .list-group-item.editing {
     background-color: #fff3cd;
     border-left: 4px solid #ffc107;
